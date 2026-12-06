@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vinaya Baswaraj — Cybersecurity Portfolio</title>
+<meta name="description" content="Portfolio of Vinaya Baswaraj, MSc Cybersecurity student at the University of Surrey.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0c1210;--surface:#121b17;--line:#22302a;--text:#e6efe9;--muted:#94a79d;
+  --accent:#4ade9b;--accent-ink:#06140d;--accent-soft:rgba(74,222,155,.1);
+  --serif:'Fraunces',Georgia,serif;--sans:'Inter',system-ui,sans-serif;--mono:'JetBrains Mono',ui-monospace,monospace;
+}
+@media (prefers-color-scheme:light){
+  :root{--bg:#f6f8f5;--surface:#ffffff;--line:#d9e1db;--text:#13201a;--muted:#55665c;
+  --accent:#0b7a4b;--accent-ink:#ffffff;--accent-soft:rgba(11,122,75,.08)}
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font:400 16px/1.65 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:960px;margin:0 auto;padding:0 24px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:56px}
+.logo{font:500 14px var(--mono);text-decoration:none;color:var(--accent)}
+nav ul{display:flex;gap:22px;list-style:none;padding:0}
+nav ul a{font-size:14px;color:var(--muted);text-decoration:none;transition:color .15s}
+nav ul a:hover{color:var(--text)}
+@media(max-width:620px){nav ul{gap:14px}nav ul li:nth-child(n+5){display:none}}
+</style>
+<nav><div class="wrap">
+  <a class="logo" href="#top">~/vinaya</a>
+  <ul>
+    <li><a href="#about">About</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</div></nav>
+
+<style>
+#top{padding:96px 0 80px}
+.eyebrow{font:400 13px var(--mono);color:var(--accent);margin-bottom:18px;display:flex;align-items:center;gap:10px}
+.eyebrow i{width:8px;height:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px var(--accent-soft)}
+h1{font:600 clamp(40px,7vw,72px)/1.04 var(--serif);letter-spacing:-.02em;margin-bottom:20px}
+.lede{font-size:clamp(18px,2.2vw,21px);color:var(--muted);max-width:620px;margin-bottom:32px}
+.lede b{color:var(--text);font-weight:500}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:11px 20px;border-radius:8px;font:500 14px var(--sans);text-decoration:none;border:1px solid var(--line);transition:transform .15s,border-color .15s}
+.btn:hover{transform:translateY(-1px);border-color:var(--accent)}
+.btn.primary{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.meta{margin-top:44px;display:flex;flex-wrap:wrap;gap:8px 28px;font:400 13px var(--mono);color:var(--muted)}
+</style>
+<style>
+.hero{display:grid;grid-template-columns:1fr 280px;gap:56px;align-items:center}
+.photo{position:relative}
+.photo img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;object-position:center 20%;border-radius:18px;border:1px solid var(--line)}
+.photo::after{content:"";position:absolute;inset:14px -14px -14px 14px;border:1px solid var(--accent);border-radius:18px;z-index:-1;opacity:.6}
+@media(max-width:820px){.hero{grid-template-columns:1fr;gap:40px}.photo{order:-1;max-width:200px}}
+</style>
+<header id="top"><div class="wrap hero">
+  <div>
+  <p class="eyebrow"><i></i>MSc Cybersecurity · University of Surrey</p>
+  <h1>Vinaya Baswaraj</h1>
+  <p class="lede">Cybersecurity graduate student with hands-on grounding in <b>vulnerability assessment</b>, <b>log analysis</b> and <b>web application security</b> — and two security tools built from scratch in Python.</p>
+  <div class="cta">
+    <a class="btn primary" href="#projects">View projects</a>
+    <a class="btn" href="#contact">Get in touch</a>
+  </div>
+  <div class="meta"><span>📍 Guildford, UK</span><span>Seeking: cybersecurity internship</span></div>
+  </div>
+  <div class="photo"><img src="photo.jpg" alt="Portrait of Vinaya Baswaraj"></div>
+</div></header>
+
+<style>
+section{padding:72px 0;border-top:1px solid var(--line)}
+.label{font:400 13px var(--mono);color:var(--accent);margin-bottom:10px}
+h2{font:600 clamp(26px,4vw,34px)/1.2 var(--serif);letter-spacing:-.01em;margin-bottom:32px}
+.about{display:grid;grid-template-columns:1.5fr 1fr;gap:48px}
+.about p{color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;align-content:flex-start}
+.chip{font:400 13px var(--mono);padding:6px 12px;border:1px solid var(--line);border-radius:999px;background:var(--surface)}
+@media(max-width:760px){.about{grid-template-columns:1fr;gap:28px}}
+</style>
+<section id="about"><div class="wrap">
+  <p class="label">01 / about</p>
+  <h2>A practical, lab-first approach to security</h2>
+  <div class="about">
+    <p>I'm an MSc Cybersecurity student at the University of Surrey with two completed internships in security operations and vulnerability assessment. I'm comfortable with Burp Suite, Nmap, Metasploit and Nessus, with practical experience across log analysis, network monitoring and the OWASP Top 10. I'm looking to bring this hands-on grounding into a cybersecurity internship.</p>
+    <div class="chips" aria-label="Core competencies">
+      <span class="chip">Vulnerability Assessment</span><span class="chip">Incident Response</span><span class="chip">Log Analysis</span><span class="chip">Network Monitoring</span><span class="chip">Web Application Security</span><span class="chip">Digital Forensics</span><span class="chip">Regulatory Compliance</span>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.tl{position:relative;padding-left:28px;border-left:1px solid var(--line)}
+.job{position:relative;padding-bottom:40px}
+.job:last-child{padding-bottom:0}
+.job::before{content:"";position:absolute;left:-34px;top:8px;width:11px;height:11px;border-radius:50%;background:var(--bg);border:2px solid var(--accent)}
+.job-head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 16px;margin-bottom:10px}
+.job h3{font:600 19px/1.3 var(--sans)}
+.job .co{color:var(--accent);font-weight:500}
+.date{font:400 13px var(--mono);color:var(--muted);padding-top:4px}
+ul.pts{padding-left:18px;color:var(--muted)}
+ul.pts li{margin-bottom:6px}
+ul.pts li::marker{color:var(--accent)}
+</style>
+<section id="experience"><div class="wrap">
+  <p class="label">02 / experience</p>
+  <h2>Work experience</h2>
+  <div class="tl">
+    <article class="job">
+      <div class="job-head"><h3>Advanced Cyber Security Intern · <span class="co">Supraja Technologies</span></h3><span class="date">Sep 2025 – Jan 2026</span></div>
+      <ul class="pts">
+        <li>Worked through a series of PortSwigger Web Security Academy labs, building a deeper practical grasp of common exploitation techniques.</li>
+        <li>Used Splunk to search, filter and visualise security event data as part of routine log review.</li>
+        <li>Reviewed system logs regularly to catch anomalies and possible indicators of compromise, escalating anything worth a closer look.</li>
+        <li>Monitored security tools during shifts and promptly reported irregular activity to the wider team.</li>
+      </ul>
+    </article>
+    <article class="job">
+      <div class="job-head"><h3>Cybersecurity Intern · <span class="co">Supraja Technologies</span></h3><span class="date">May 2025 – Aug 2025</span></div>
+      <ul class="pts">
+        <li>Took part in structured lab simulations covering the fundamentals of network and web application security.</li>
+        <li>Ran vulnerability assessments in test environments with Burp Suite, Nmap and Metasploit, identifying open ports, misconfigurations and exploitable services.</li>
+        <li>Studied the OWASP Top 10 in depth — SQL injection, cross-site scripting and weak authentication among them — and practised identifying and exploiting each in a controlled lab.</li>
+      </ul>
+    </article>
+  </div>
+</div></section>
+
+<style>
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:28px;transition:border-color .2s,transform .2s}
+.card:hover{border-color:var(--accent);transform:translateY(-2px)}
+.card .tag{font:400 12px var(--mono);color:var(--accent);margin-bottom:12px}
+.card h3{font:600 21px/1.25 var(--serif);margin-bottom:14px}
+.card ul{padding-left:18px;color:var(--muted);font-size:15px}
+.card li{margin-bottom:8px}
+.card li::marker{color:var(--accent)}
+.stack{display:flex;flex-wrap:wrap;gap:6px;margin-top:18px}
+.stack span{font:400 12px var(--mono);padding:3px 9px;border-radius:6px;background:var(--accent-soft);color:var(--accent)}
+@media(max-width:760px){.grid{grid-template-columns:1fr}}
+</style>
+<section id="projects"><div class="wrap">
+  <p class="label">03 / projects</p>
+  <h2>Things I've built</h2>
+  <div class="grid">
+    <article class="card">
+      <p class="tag">digital forensics · python</p>
+      <h3>Metadata Extractor &amp; Correlation Tool</h3>
+      <ul>
+        <li>Desktop forensics app that pulls metadata (authors, timestamps, EXIF) from images, PDFs and DOCX files, and computes MD5/SHA256 hashes for integrity checks.</li>
+        <li>Correlation feature surfaces metadata shared across files to help link evidence together, plus audit logging, CSV/PDF export and a searchable GUI table.</li>
+      </ul>
+      <div class="stack"><span>Python</span><span>Tkinter</span><span>ttkbootstrap</span><span>PyPDF2</span><span>python-docx</span><span>exifread</span><span>ReportLab</span></div>
+    </article>
+    <article class="card">
+      <p class="tag">appsec · automation</p>
+      <h3>Automated Web Vulnerability Scanner</h3>
+      <ul>
+        <li>Combines web crawling, SQL injection mapping and vulnerability detection in one automated workflow, significantly cutting manual testing time.</li>
+        <li>Crawling logic enumerates pages and parameters efficiently across a target site, improving scan coverage and accuracy.</li>
+      </ul>
+      <div class="stack"><span>Python</span><span>Web crawling</span><span>SQL injection</span></div>
+    </article>
+  </div>
+</div></section>
+
+<style>
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.skills h3{font:500 13px var(--mono);color:var(--accent);margin-bottom:14px}
+.skills ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.skills li{font-size:14px;padding:6px 12px;border:1px solid var(--line);border-radius:8px;background:var(--surface)}
+@media(max-width:760px){.skills{grid-template-columns:1fr}}
+</style>
+<section id="skills"><div class="wrap">
+  <p class="label">04 / skills</p>
+  <h2>Tools &amp; technologies</h2>
+  <div class="skills">
+    <div><h3>security tools</h3><ul><li>Nmap</li><li>Nessus</li><li>Burp Suite</li><li>Wireshark</li><li>Metasploit</li><li>Splunk</li></ul></div>
+    <div><h3>technical</h3><ul><li>Core Java</li><li>Python</li><li>HTML</li><li>CSS</li><li>Oracle SQL</li><li>PostgreSQL</li></ul></div>
+    <div><h3>soft skills</h3><ul><li>Problem solving</li><li>Team collaboration</li><li>Effective communication</li></ul></div>
+  </div>
+</div></section>
+
+<style>
+.edu{display:grid;gap:0}
+.edu-row{display:grid;grid-template-columns:150px 1fr;gap:8px 24px;padding:18px 0;border-bottom:1px solid var(--line)}
+.edu-row:first-child{padding-top:0}
+.edu-row .date{padding-top:2px}
+.edu-row h3{font:600 17px/1.35 var(--sans)}
+.edu-row p{color:var(--muted);font-size:15px}
+@media(max-width:620px){.edu-row{grid-template-columns:1fr}}
+</style>
+<section id="education"><div class="wrap">
+  <p class="label">05 / education</p>
+  <h2>Education</h2>
+  <div class="edu">
+    <div class="edu-row"><span class="date">2026 – 2028</span><div><h3>MSc Cybersecurity</h3><p>University of Surrey, Guildford, UK</p></div></div>
+    <div class="edu-row"><span class="date">Aug 2025</span><div><h3>BTech, Cybersecurity — 83%</h3><p>Guru Nanak Institutions of Technical Campus, Hyderabad, Telangana</p></div></div>
+    <div class="edu-row"><span class="date">Mar 2021</span><div><h3>Intermediate (Class 12)</h3><p>Narayana Junior College, Hyderabad, Telangana</p></div></div>
+    <div class="edu-row"><span class="date">Feb 2019</span><div><h3>SSC (Class 10)</h3><p>Veda High School, Kosgi, Narayanapet, Telangana</p></div></div>
+  </div>
+</div></section>
+
+<style>
+#contact{text-align:center;padding:96px 0}
+#contact h2{margin-bottom:16px}
+#contact p.sub{color:var(--muted);max-width:480px;margin:0 auto 28px}
+#contact .cta{justify-content:center}
+.mailline{margin-top:22px;font:400 14px var(--mono);color:var(--muted)}
+footer{border-top:1px solid var(--line);padding:24px 0;font:400 13px var(--mono);color:var(--muted);text-align:center}
+</style>
+<section id="contact"><div class="wrap">
+  <p class="label">06 / contact</p>
+  <h2>Let's talk security</h2>
+  <p class="sub">I'm looking for a cybersecurity internship where I can keep building on hands-on, practical work.</p>
+  <div class="cta">
+    <a class="btn primary" href="mailto:vinayastd2003@gmail.com">Email me</a>
+    <a class="btn" href="https://www.linkedin.com/in/vinaya-baswaraj-potla-8b9429256/">LinkedIn</a>
+    <a class="btn" href="https://github.com/vinaya618">GitHub</a>
+  </div>
+  <p class="mailline">vinayastd2003@gmail.com · +44 7344 796330 · Guildford, UK</p>
+</div></section>
+<footer>© 2026 Vinaya Baswaraj</footer>
+
+</body>
+</html>
